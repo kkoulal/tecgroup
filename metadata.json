@@ -1,0 +1,5 @@
+{
+  "name": "Neural Network Hero",
+  "description": "A minimal, aesthetic hero section featuring a custom CPPN shader visualization, built with React Three Fiber and Tailwind CSS following strict design system color constraints.",
+  "requestFramePermissions": []
+}
